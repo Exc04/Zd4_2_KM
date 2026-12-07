@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+
+    <!-- Crime list -->
+    <string name="crime_list_title">Crime list</string>
+    <string name="crime_list_empty">No crimes yet.\nTap “New crime” to add one.</string>
+    <string name="new_crime">New crime</string>
+    <string name="crime_untitled">Untitled crime</string>
+    <string name="responsible_person">Responsible person: Kaigorodov</string>
+
+    <!-- Crime details -->
+    <string name="back_to_list">← Back to list</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_title_hint">Enter a title for the crime.</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="crime_category_label">Category</string>
+    <string name="crime_suspect_text">CHOOSE SUSPECT</string>
+    <string name="crime_report_text">SEND CRIME REPORT</string>
+    <string name="crime_suspect_hint_empty">No suspect selected. Choose a contact from the address book — the details will open on a separate screen.</string>
+    <string name="crime_suspect_hint">The selected contact is saved with this crime and shown in the crime list.</string>
+
+    <!-- Report -->
+    <string name="crime_report">%1$s! The crime was discovered on %2$s. %3$s, and %4$s.</string>
+    <string name="crime_report_solved">The case is solved</string>
+    <string name="crime_report_unsolved">The case is not solved</string>
+    <string name="crime_report_no_suspect">there is no suspect</string>
+    <string name="crime_report_suspect">the suspect is %1$s</string>
+    <string name="crime_report_subject">CriminalIntent</string>
+    <string name="send_report">Send crime report via</string>
+
+    <!-- Suspect screen -->
+    <string name="back_to_crime">← Back to crime</string>
+    <string name="suspect_details_title">Suspect details</string>
+    <string name="suspect_name_label">Suspect</string>
+    <string name="suspect_no_name">No suspect selected</string>
+    <string name="suspect_saved_hint">This contact is saved in the crime record and will appear in the crime list.</string>
+    <string name="crime_info_label">Crime</string>
+    <string name="date_label">Date</string>
+    <string name="status_label">Status</string>
+    <string name="status_solved">Solved</string>
+    <string name="status_unsolved">Not solved</string>
+
+    <string name="contact_read_error">Could not read the selected contact.</string>
+
+    <string-array name="crime_categories">
+        <item>Administrative</item>
+        <item>Criminal</item>
+        <item>Disciplinary</item>
+    </string-array>
+</resources>
